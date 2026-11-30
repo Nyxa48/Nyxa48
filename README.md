@@ -24,8 +24,8 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top" align="left"><h3>Role fit</h3><p>Frontend or full-stack engineer · Rust · HTML · JavaScript</p></td>
-<td width="33%" valign="top" align="left"><h3>Public proof</h3><p>6 repositories · 12 stars&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></td>
-<td width="33%" valign="top" align="left"><h3>Momentum</h3><p>158 contributions · 25 active days&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></td>
+<td width="33%" valign="top" align="left"><h3>Public proof</h3><p>6 repositories · 12 stars</p></td>
+<td width="33%" valign="top" align="left"><h3>Momentum</h3><p>158 contributions · 25 active days</p></td>
 </tr>
 </table>
 </div>
@@ -80,11 +80,11 @@
 <div align="center">
 <table width="100%">
 <tr>
-<td width="20%" align="center"><strong>Rust</strong><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>45%&nbsp;of&nbsp;public&nbsp;code</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-<td width="20%" align="center"><strong>HTML</strong><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>24%&nbsp;of&nbsp;public&nbsp;code</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-<td width="20%" align="center"><strong>JavaScript</strong><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>14%&nbsp;of&nbsp;public&nbsp;code</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-<td width="20%" align="center"><strong>C#</strong><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>9%&nbsp;of&nbsp;public&nbsp;code</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-<td width="20%" align="center"><strong>Java</strong><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>3%&nbsp;of&nbsp;public&nbsp;code</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+<td width="20%" align="center"><strong>Rust</strong><br /><sub>45%&nbsp;of&nbsp;public&nbsp;code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>24%&nbsp;of&nbsp;public&nbsp;code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>14%&nbsp;of&nbsp;public&nbsp;code</sub></td>
+<td width="20%" align="center"><strong>C#</strong><br /><sub>9%&nbsp;of&nbsp;public&nbsp;code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>3%&nbsp;of&nbsp;public&nbsp;code</sub></td>
 </tr>
 </table>
 </div>
@@ -103,7 +103,7 @@
 <div align="center">
 <table width="100%">
 <tr>
-<td width="62%" valign="middle" align="left"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p></td>
+<td width="62%" valign="middle" align="left"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
 <td width="38%" valign="middle" align="right"><a href="https://github.com/nyxa48">GitHub</a><br /><a href="https://www.linkedin.com/in/emir-samed-yalcinkaya/">LinkedIn</a></td>
 </tr>
 </table>
