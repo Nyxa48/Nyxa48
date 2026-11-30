@@ -9,7 +9,7 @@
 <p>Software Developer • Privacy-First Web Extensions, Classical CV/ML &amp; Distributed Java/.NET Systems.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Turkey · Building at @OpenSource</sub></p>
-<p><a href="https://github.com/nyxa48">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/emir-samed-yalcinkaya/">Website</a></p>
+<p><a href="https://github.com/nyxa48">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/emir-samed-yalcinkaya/">Linkedin</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/114307618?v=4" width="180" alt="Emir Samed Y. GitHub avatar" />
