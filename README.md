@@ -1,62 +1,115 @@
 <div align="center">
 
-# Emir Samed Yalçınkaya
-### Software Developer • Backend & Distributed Systems, Privacy-First Browser Extensions & Applied CV/ML
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/emir-samed-yalcinkaya/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:emirsamedyalcinkaya@gmail.com">
-    <img src="https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
-  <a href="https://addons.mozilla.org/en-US/firefox/addon/lincle/">
-    <img src="https://img.shields.io/badge/Firefox_Add--on-Lincle-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-on" />
-  </a>
-</p>
-
-<p align="center">
-  <em>Building maintainable backend architectures, distributed task & data systems,<br/>zero-telemetry browser extensions, and classical computer vision pipelines.</em>
-</p>
-
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · nyxa48</sub></p>
+<h1>Emir Samed Y.</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Software Developer • Privacy-First Web Extensions, Classical CV/ML &amp; Distributed Java/.NET Systems.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Turkey · Building at @OpenSource</sub></p>
+<p><a href="https://github.com/nyxa48">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/emir-samed-yalcinkaya/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/114307618?v=4" width="180" alt="Emir Samed Y. GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-## 🛠️ Tech Stack & Tooling
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Rust · HTML · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>6 repositories · 12 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>158 contributions · 25 active days</p></td>
+</tr>
+</table>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,python,opencv,sklearn,js,php,mysql,cassandra,sqlite,docker,git&theme=dark&perline=7" alt="Tech Stack Icons" />
-</div>
+<p><sub>Software Developer • Privacy-First Web Extensions, Classical CV/ML &amp; Distributed Java/.NET Systems.</sub></p>
 
----
+<h2>Proof at a glance</h2>
 
-## 🚀 Selected Projects
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>12</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>158</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-| Project | Overview & Architecture | Stack |
-| :--- | :--- | :---: |
-| **🌐 [Lincle](https://github.com/Nyxa48/lincle)** | Privacy-first browser extension that resolves link shorteners, skips redirect timers & unlocks scroll-locked pages 100% locally. ([Firefox Add-on ↗](https://addons.mozilla.org/en-US/firefox/addon/lincle/)) | ![Manifest V3](https://img.shields.io/badge/Manifest_V3-10b981?style=flat-square&logo=firefoxbrowser&logoColor=white) |
-| **🛒 [Hepsisepette](https://github.com/Nyxa48/hepsisepette)** | Decoupled client-server e-commerce & digital wallet platform with polyglot relational/NoSQL persistence (MySQL + Apache Cassandra). | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) |
-| **🤝 [Vera Platform](https://github.com/Nyxa48/vera-platform)** | B2B and freelancer project, milestone, and wallet management ecosystem with RBAC and dual-database audit logging. | ![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
-| **🦺 Aegis-Vision** | Classical CV & ML pipeline (1,807-D HOG + HSV/Contour fusion, RBF SVM) for industrial PPE detection & spatial hazard scoring on SH17. | ![OpenCV](https://img.shields.io/badge/OpenCV_%2B_SVM-5C3EE8?style=flat-square&logo=opencv&logoColor=white) |
-| **⚡ Chronos-SPI** | Zero-dependency distributed task scheduler & custom thread-pool engine with runtime `.jar` plugin hot-loading. | ![Java SPI](https://img.shields.io/badge/Java_21_SPI-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| **🔐 AES-State-Inspector** | Zero-dependency byte-level AES-128 cryptographic visualizer and GF(2^8) finite-field math inspector with live avalanche analysis. | ![AES-128](https://img.shields.io/badge/FIPS--197-00caf5?style=flat-square&logo=javascript&logoColor=black) |
-| **🛰️ [LASF](https://github.com/yunusakay/LASF) & [GardeFrais](https://github.com/yunusakay/GardeFrais)** | *Team Collaborations:* NASA ISS telemetry-calibrated closed-loop space farming digital twin (SITL) & IoT cold-chain spoilage routing simulator. | ![Python SITL](https://img.shields.io/badge/Python_SITL-3776AB?style=flat-square&logo=python&logoColor=white) |
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nyxa48"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=nyxa48&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114307618%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=nyxa48&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114307618%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Emir Samed Y. GitHub proof metrics" />
+</picture></a>
+</p>
 
-<br/>
+<h2>Selected work</h2>
 
-<details>
-<summary><b>🇹🇷 Türkçe Proje Açıklamaları ve Özeti (Görmek için tıklayın)</b></summary>
-<br/>
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=nyxa48&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114307618%3Fv%3D4&repos=nyxa48%2Flincle%2Cnyxa48%2Fhepsisepette%2Cnyxa48%2Fvera-platform%2Cnyxa48%2Faegis-bio&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=nyxa48&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114307618%3Fv%3D4&repos=nyxa48%2Flincle%2Cnyxa48%2Fhepsisepette%2Cnyxa48%2Fvera-platform%2Cnyxa48%2Faegis-bio&v=recruiter-projects-1&mode=dark" width="100%" alt="Emir Samed Y. selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Nyxa48/lincle">lincle</a></h3>
+<p>Privacy-first Manifest V3 browser extension that bypasses link shorteners, skips redirect timers &amp; unlocks scroll-locked pages 100% locally.</p>
+<p><sub>JavaScript · ⭐ 4 · 🍴 0</sub></p>
+<p><a href="https://github.com/Nyxa48/lincle">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-> **Özet:** Ölçeklenebilir arka uç mimarileri, dağıtık görev/veri sistemleri, gizlilik odaklı tarayıcı eklentileri ve klasik bilgisayarlı görü hatları geliştiriyorum.
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Nyxa48/hepsisepette">hepsisepette</a></h3><p>Full-stack E-Commerce &amp; Digital Wallet simulation featuring a Spring Boot REST API, JavaFX desktop client, MySQL, Apache Cassandra &amp; Docker.</p><p><sub>Java · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Nyxa48/vera-platform">vera-platform</a></h3><p>Modern B2B &amp; Freelancer project, contract, and workflow management ecosystem built with .NET 10.0, Entity Framework Core, and SQLite.</p><p><sub>HTML · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Nyxa48/aegis-bio">aegis-bio</a></h3><p>AEGIS-BIO: Offline-first astronaut biometric monitoring and mission control suite in Rust for NASA Space Apps 2026 (Team Los Galacticos)</p><p><sub>Rust · ⭐ 2</sub></p></td>
+</tr>
+</table>
 
-- **[Lincle](https://github.com/Nyxa48/lincle)** (`JavaScript`, `Manifest V3`) — Link kısaltıcıları çözen, geri sayım sayaçlarını atlayan ve kaydırma kilitli sayfaları %100 yerel olarak açan gizlilik odaklı tarayıcı eklentisi. ([Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lincle/) üzerinde yayında).
-- **[Hepsisepette](https://github.com/Nyxa48/hepsisepette)** (`Java`, `Spring Boot`, `JavaFX`, `MySQL`, `Cassandra`, `Docker`) — İlişkisel (MySQL) ve NoSQL (Apache Cassandra) hibrit veri katmanına sahip, istemci-sunucu ayrımlı e-ticaret ve dijital cüzdan platformu.
-- **[Vera Platform](https://github.com/Nyxa48/vera-platform)** (`.NET 10`, `ASP.NET Core`, `EF Core`, `SQLite`) — Çift veritabanlı denetim kayıtlarına (audit logging) ve rol tabanlı yetkilendirmeye sahip B2B ve serbest çalışan proje, aşama ve cüzdan yönetim ekosistemi.
-- **Aegis-Vision** (`Python`, `OpenCV`, `Scikit-Learn`) — SH17 veri seti üzerinde endüstriyel KKD (baret, yelek, maske) tespiti ve uzamsal tehlike puanlaması yapan klasik görüntü işleme (1.807-B HOG + HSV/Kontur) ve makine öğrenmesi (RBF SVM) hattı.
-- **Chronos-SPI** (`Java 21`, `Maven`, `Java SPI`) — Çalışma zamanında dinamik `.jar` eklenti yükleme (hot-loading) destekli, sıfır harici bağımlılıklı görev zamanlayıcı ve özel iş parçacığı havuzu motoru.
-- **AES-State-Inspector** (`JavaScript`, `FIPS-197`, `GF(2^8)`) — Bayt düzeyinde AES-128 şifreleme adımlarını, GF(2^8) sonlu cisim aritmetiğini ve çığ etkisini (avalanche effect) inceleyen etkileşimli kriptografi görselleştiricisi.
-- **[LASF](https://github.com/yunusakay/LASF) & [GardeFrais](https://github.com/yunusakay/GardeFrais)** *(Ekip Çalışmaları)* — NASA ISS telemetrisiyle kalibre edilmiş kapalı döngü uzay tarımı dijital ikizi (SITL) ve IoT soğuk zincir bozulma/rota simülatörü.
+<h2>Technical toolkit</h2>
 
-</details>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=nyxa48&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114307618%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=nyxa48&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114307618%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Emir Samed Y. technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Rust</strong><br /><sub>45% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>24% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>14% of public code</sub></td>
+<td width="20%" align="center"><strong>C#</strong><br /><sub>9% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>3% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=nyxa48&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114307618%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=nyxa48&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114307618%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Emir Samed Y. contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/nyxa48">GitHub</a><br /><a href="https://www.linkedin.com/in/emir-samed-yalcinkaya/">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Emir Samed Y. · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nyxa48">GitSkins</a></sub></p>
